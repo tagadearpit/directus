@@ -73,9 +73,10 @@ export async function apply(
 			const { default: fs } = await import('fs');
 			const fileContent = fs.readFileSync(snapshotPath, 'utf8');
 
-			targetSnapshot = snapshotPath.endsWith('.yaml') || snapshotPath.endsWith('.yml')
-				? (loadYaml(fileContent) as Snapshot)
-				: JSON.parse(fileContent);
+			targetSnapshot =
+				snapshotPath.endsWith('.yaml') || snapshotPath.endsWith('.yml')
+					? (loadYaml(fileContent) as Snapshot)
+					: JSON.parse(fileContent);
 		} else {
 			logger.error(`Snapshot path is required.`);
 			process.exit(1);

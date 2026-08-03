@@ -1,4 +1,15 @@
-import type { ActionEventParams, Field, MutationOptions, RawField, Relation, SchemaOverview, Snapshot, SnapshotCollection, SnapshotDiff, SnapshotField } from '@directus/types';
+import type {
+	ActionEventParams,
+	Field,
+	MutationOptions,
+	RawField,
+	Relation,
+	SchemaOverview,
+	Snapshot,
+	SnapshotCollection,
+	SnapshotDiff,
+	SnapshotField,
+} from '@directus/types';
 import { DiffKind } from '@directus/types';
 import type { Diff, DiffDeleted, DiffNew } from 'deep-diff';
 import deepDiff from 'deep-diff';
